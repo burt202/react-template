@@ -27,8 +27,8 @@ export default [
     },
   },
   eslintJs.configs.recommended,
-  ...tsEslint.configs.recommended,
   ...tsEslint.configs.strictTypeChecked,
+  ...tsEslint.configs.stylisticTypeChecked,
   importPlugin.flatConfigs.recommended,
   {
     plugins: {
@@ -50,6 +50,7 @@ export default [
       ],
       "no-console": ["warn", {allow: ["info", "warn", "error"]}],
       "object-shorthand": "error",
+      "react/react-in-jsx-scope": "off",
       "no-unused-vars": "off",
       "@typescript-eslint/no-unused-vars": [
         "error",
@@ -57,7 +58,6 @@ export default [
           argsIgnorePattern: "^_",
         },
       ],
-      "react/react-in-jsx-scope": "off",
       "simple-import-sort/imports": "error",
       "simple-import-sort/exports": "error",
       "import/no-unresolved": "off",
@@ -65,7 +65,7 @@ export default [
       "import/newline-after-import": "error",
       "import/no-duplicates": "error",
       "react-hooks/incompatible-library": "off",
-      "@typescript-eslint/no-unnecessary-type-parameters": "off",
+      "@typescript-eslint/non-nullable-type-assertion-style": "off",
     },
   },
 ]

@@ -12,11 +12,5 @@
     // react settings
     "jsx": "react"
   },
-  // for webpack/ts-loader
-  "ts-node": {
-    "compilerOptions": {
-      "module": "commonjs"
-    }
-  },
   "include": ["./src/**/*", "./webpack/*", "./global.d.ts"]
 }
